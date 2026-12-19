@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q02 - Counter</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .card {
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+      #count {
+        font-size: 96px;
+        font-weight: bold;
+        color: #333;
+        margin: 0 0 20px 0;
+      }
+      .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+      }
+      button {
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #45a049;
+      }
+      #reset-btn {
+        background-color: #888;
+      }
+      #reset-btn:hover {
+        background-color: #666;
+      }
+      #msg {
+        margin-top: 15px;
+        min-height: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 2 -->
+    <div class="card">
+      <p id="count">0</p>
+      <div class="buttons">
+        <button id="minus-btn">−</button>
+        <button id="reset-btn">Reset</button>
+        <button id="plus-btn">+</button>
+      </div>
+      <p id="msg"></p>
+    </div>
+
+    <script src="q_02.js"></script>
+  </body>
+</html>

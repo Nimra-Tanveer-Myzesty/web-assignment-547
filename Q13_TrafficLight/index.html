@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q13 - Traffic Light</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px gray;
+        padding: 30px;
+        text-align: center;
+      }
+      .light-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        background-color: #222;
+        border-radius: 15px;
+        padding: 20px;
+        margin: 0 auto 25px;
+        width: 100px;
+      }
+      .light {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background-color: #555;
+        transition: background-color 0.3s;
+      }
+      #red.on {
+        background-color: red;
+      }
+      #yellow.on {
+        background-color: yellow;
+      }
+      #green.on {
+        background-color: limegreen;
+      }
+      #next-btn {
+        padding: 14px 24px;
+        font-size: 20px;
+        font-family: inherit;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      #next-btn:hover {
+        background-color: #45a049;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 13 -->
+    <div class="container">
+      <div class="light-box">
+        <div id="red" class="light"></div>
+        <div id="yellow" class="light"></div>
+        <div id="green" class="light"></div>
+      </div>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <script src="q_13.js"></script>
+  </body>
+</html>

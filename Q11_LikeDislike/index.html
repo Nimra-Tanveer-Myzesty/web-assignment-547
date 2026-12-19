@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q11 - Like and Dislike</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px gray;
+        padding: 30px;
+        text-align: center;
+      }
+      h1 {
+        margin: 0 0 25px;
+        font-size: 32px;
+      }
+      .buttons {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+      }
+      .item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      button {
+        padding: 12px 22px;
+        font-size: 20px;
+        font-family: inherit;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: opacity 0.2s;
+      }
+      button:hover {
+        opacity: 0.85;
+      }
+      #like-btn {
+        background-color: #4caf50;
+      }
+      #dislike-btn {
+        background-color: #e53935;
+      }
+      .count {
+        font-size: 24px;
+        font-weight: bold;
+        min-width: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 11 -->
+    <div class="container">
+      <h1>Like or Dislike?</h1>
+      <div class="buttons">
+        <div class="item">
+          <button id="like-btn">👍 Like</button>
+          <span id="like-count" class="count">0</span>
+        </div>
+        <div class="item">
+          <button id="dislike-btn">👎 Dislike</button>
+          <span id="dislike-count" class="count">0</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="q_11.js"></script>
+  </body>
+</html>

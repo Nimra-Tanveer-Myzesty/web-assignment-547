@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Events – Web Technologies Assignment</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f3f5fa;color:#1f2937;line-height:1.5}
+    header{background:linear-gradient(135deg,#1e3a8a,#4f46e5);color:#fff;padding:3rem 1.25rem;text-align:center}
+    header h1{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:.5rem}
+    .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;margin:1rem 0 1.5rem;opacity:.95}
+    .meta span b{font-weight:600;opacity:.8}
+    .btn{display:inline-block;background:#fff;color:#1e3a8a;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+    main{max-width:1100px;margin:0 auto;padding:2.5rem 1.25rem}
+    main h2{margin-bottom:1.25rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.1rem}
+    .card{display:flex;flex-direction:column;gap:.4rem;background:#fff;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;box-shadow:0 1px 4px rgba(0,0,0,.08);transition:transform .15s,box-shadow .15s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(30,58,138,.18)}
+    .num{color:#4f46e5;font-weight:700;font-size:.9rem}
+    .card h3{font-size:1.05rem;flex:1}
+    .open{color:#1e3a8a;font-weight:600;font-size:.9rem}
+    footer{text-align:center;padding:1.5rem;color:#6b7280;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JS Events</h1>
+    <p>Web Technologies Assignment</p>
+    <div class="meta">
+      <span><b>Name:</b> Nimra Tanveer</span>
+      <span><b>Roll No:</b> 547</span>
+      <span><b>Course:</b> Web Technologies</span>
+      <span><b>Instructor:</b> Sir Hasnain Shahzad</span>
+    </div>
+    <a class="btn" href="https://drive.google.com/file/d/1QH_mIr8twsNgvNHwlmVNlEAcWXEsJJff/view?usp=sharing" target="_blank" rel="noopener">&#9654; Demo Video</a>
+  </header>
+  <main>
+    <h2>Questions</h2>
+    <div class="grid">
+      <a class="card" href="Q01_HelloButton/index.html"><span class="num">Q01</span><h3>Hello Button</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q02_Counter/index.html"><span class="num">Q02</span><h3>Counter</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q03_LiveNamePreview/index.html"><span class="num">Q03</span><h3>Live Name Preview</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q04_CharacterCounter/index.html"><span class="num">Q04</span><h3>Character Counter</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q05_ColourPicker/index.html"><span class="num">Q05</span><h3>Colour Picker</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q06_HoverCard/index.html"><span class="num">Q06</span><h3>Hover Card</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q07_KeyPress/index.html"><span class="num">Q07</span><h3>Key Press</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q08_LoginFormCheck/index.html"><span class="num">Q08</span><h3>Login Form Check</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q09_ShowPassword/index.html"><span class="num">Q09</span><h3>Show Password</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q10_DarkModeButton/index.html"><span class="num">Q10</span><h3>Dark Mode Button</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q11_LikeDislike/index.html"><span class="num">Q11</span><h3>Like and Dislike</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q12_RandomGreeting/index.html"><span class="num">Q12</span><h3>Random Greeting</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q13_TrafficLight/index.html"><span class="num">Q13</span><h3>Traffic Light</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q14_FontSizeButtons/index.html"><span class="num">Q14</span><h3>Font Size Buttons</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q15_ShowHide/index.html"><span class="num">Q15</span><h3>Show and Hide</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q16_CopyText/index.html"><span class="num">Q16</span><h3>Copy Text</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q18_DoubleClickGrow/index.html"><span class="num">Q18</span><h3>Double-Click to Grow</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q19_ShoutBox/index.html"><span class="num">Q19</span><h3>Shout Box</h3><span class="open">Open &rarr;</span></a>
+      <a class="card" href="Q20_PasswordStrength/index.html"><span class="num">Q20</span><h3>Password Strength</h3><span class="open">Open &rarr;</span></a>
+    </div>
+  </main>
+  <footer>&copy; Nimra Tanveer &middot; Roll No 547</footer>
+</body>
+</html>

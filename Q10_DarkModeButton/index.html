@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q10 - Dark Mode Button</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: white;
+        color: black;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: background-color 0.3s, color 0.3s;
+      }
+      .container {
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px gray;
+        max-width: 600px;
+        padding: 20px;
+        text-align: center;
+      }
+      h1 {
+        margin: 0 0 20px;
+        font-size: 36px;
+      }
+      p {
+        margin: 0 0 30px;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      #theme-btn {
+        padding: 14px 24px;
+        font-size: 20px;
+        font-family: inherit;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      #theme-btn:hover {
+        background-color: #45a049;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 10 -->
+    <div class="container">
+      <h1>Welcome</h1>
+      <p>
+        This is a simple page. Click the button below to switch between a light
+        theme and a dark theme.
+      </p>
+      <button id="theme-btn">Dark Mode</button>
+    </div>
+
+    <script src="q_10.js"></script>
+  </body>
+</html>

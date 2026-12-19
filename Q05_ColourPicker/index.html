@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q05 - Colour Picker</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .card {
+        width: 380px;
+        background-color: white;
+        padding: 50px 60px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+      select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 14px 44px 14px 18px;
+        font-size: 20px;
+        font-family: inherit;
+        color: #333;
+        background-color: #fafafa;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'><path d='M1 1l6 6 6-6' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+        background-repeat: no-repeat;
+        background-position: right 18px center;
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s;
+      }
+      select:hover {
+        border-color: #4caf50;
+      }
+      select:focus {
+        outline: none;
+        border-color: #4caf50;
+        box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.2);
+      }
+      /* basic option style (works in every browser) */
+      option {
+        padding: 10px 16px;
+        background-color: white;
+        color: #333;
+      }
+      option:checked {
+        background-color: #c8e6c9;
+      }
+
+      /* fully styled list with round corners (Chrome / Edge 135+) */
+      @supports (appearance: base-select) {
+        select,
+        select::picker(select) {
+          appearance: base-select;
+        }
+        select::picker-icon {
+          display: none;
+        }
+        select::picker(select) {
+          margin-top: 6px;
+          padding: 6px;
+          background-color: white;
+          border: 2px solid #ddd;
+          border-radius: 12px;
+          box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+        }
+        option {
+          border-radius: 8px;
+          cursor: pointer;
+          transition: background-color 0.15s;
+        }
+        option:hover {
+          background-color: #e8f5e9;
+        }
+        option:checked {
+          background-color: #c8e6c9;
+        }
+        option::checkmark {
+          display: none;
+        }
+      }
+      /* shade input + submit button */
+      .shade-row {
+        display: flex;
+        gap: 10px;
+        width: 100%;
+      }
+      #shade-val {
+        flex: 1;
+        min-width: 0;
+        padding: 14px 18px;
+        font-size: 18px;
+        font-family: inherit;
+        color: #333;
+        background-color: #fafafa;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s;
+      }
+      #shade-val:hover {
+        border-color: #4caf50;
+      }
+      #shade-val:focus {
+        outline: none;
+        border-color: #4caf50;
+        box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.2);
+      }
+      #shade-btn {
+        padding: 14px 24px;
+        font-size: 18px;
+        font-family: inherit;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      #shade-btn:hover {
+        background-color: #45a049;
+      }
+      #shade-btn:active {
+        background-color: #3d8b40;
+      }
+      #color-box {
+        width: 220px;
+        height: 220px;
+        margin-top: 10px;
+        background-color: #ddd;
+        border: 2px solid #ddd;
+        border-radius: 12px;
+        transition: background-color 0.3s;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 5 -->
+    <div class="card">
+      <select id="color-select">
+        <option value="">Choose colour</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+      </select>
+      <div class="shade-row">
+        <input id="shade-val" type="text" placeholder="Custome Color e.g, #333 ">
+        <button id="shade-btn" type="submit">Submit</button>
+      </div>
+      <div id="color-box"></div>
+    </div>
+
+    <script src="q_05.js"></script>
+  </body>
+</html>

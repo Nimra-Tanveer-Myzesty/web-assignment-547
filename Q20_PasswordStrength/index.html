@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q20 - Password Strength</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px gray;
+        width: 400px;
+        padding: 30px;
+        text-align: center;
+      }
+      .input-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+      .show-toggle {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 20px;
+        cursor: pointer;
+        user-select: none;
+        background-color: rgb(129, 210, 7);
+        border-radius: 5px;
+      }
+      #password {
+        padding: 12px;
+        font-size: 18px;
+        width: 65%;
+        border: 1px solid #aaa;
+        border-radius: 8px;
+      }
+      #strength {
+        margin: 20px 0 0;
+        font-size: 20px;
+        font-weight: bold;
+        min-height: 1.6em;
+      }
+      .weak {
+        color: red;
+      }
+      .medium {
+        color: orange;
+      }
+      .strong {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Name: Nimra Tanveer   Roll No: 547   Question: 20 -->
+    <div class="container">
+      <div class="input-row">
+        <input type="password" id="password" placeholder="Enter password..." />
+        <button class="show-toggle" id="show-password">Show</button>
+      </div>
+      <p id="strength"></p>
+      <p>Length: <span id="len"></span></p>
+    </div>
+
+    <script src="q_20.js"></script>
+  </body>
+</html>
